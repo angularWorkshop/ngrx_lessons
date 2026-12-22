@@ -1,0 +1,37 @@
+{
+  "name": "@angular-workshop/ngrx-lessons",
+  "version": "0.2.0",
+  "private": true,
+  "description": "EduTec course: state management in Angular",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run test",
+    "start:dev": "node scripts/stackblitz-status.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@angular/common": "22.3.4",
+    "@angular/compiler": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angular/platform-browser": "22.3.4",
+    "@angular/router": "22.3.4",
+    "@ngxs/storage-plugin": "22.0.0",
+    "@ngxs/store": "22.0.0",
+    "rxjs": "7.8.2",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "jsdom": "^26.1.0",
+    "typescript": "~6.0.0",
+    "vitest": "^3.2.4"
+  },
+  "stackblitz": {
+    "startCommand": "npm run start:dev"
+  }
+}
